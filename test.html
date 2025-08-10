@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+    }
+    /* Header */
+    .header {
+        background-color: #6b0f1a; /* สีพื้นหลังหัวข้อ */
+        color: white;
+        padding: 20px;
+        position: relative;
+    }
+    .header h1 {
+        margin: 0;
+        font-size: 80px;
+        font-weight: bold;
+        background: linear-gradient(to right, #b08a2e, #fff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .home-btn {
+        position: absolute;
+        right: 20px;
+        top: 30px;
+        background-color: #4da6c0;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        padding: 8px 15px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    /* Content */
+    .content {
+        display: flex;
+        padding: 40px;
+        gap: 40px;
+    }
+    .profile-pic img {
+        width: 200px;
+        height: 200px;
+        background-color: #ddd;
+        object-fit: cover;
+    }
+    .profile-info {
+        flex: 1;
+    }
+    .profile-info h2 {
+        color: #b08a2e;
+        margin-top: 0;
+    }
+    .info-sections {
+        display: flex;
+        gap: 50px;
+        margin-top: 20px;
+    }
+    .section {
+        width: 300px;
+    }
+    .section h3 {
+        color: #b08a2e;
+        margin-bottom: 10px;
+    }
+    .section p {
+        color: #b08a2e;
+        line-height: 1.5;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <h1>PROFILE</h1>
+    <button class="home-btn" onclick="goHome()">HOME</button>
+</div>
+
+<div class="content">
+    <div class="profile-pic">
+        <img src="https://via.placeholder.com/200x200.png?text=Profile" alt="Profile Picture">
+    </div>
+    <div class="profile-info">
+        <h2>FNAME LANME</h2>
+        <div class="info-sections">
+            <div class="section">
+                <h3>ประวัติส่วนตัว</h3>
+                <p>กแอ้าสหก้อหกิลสหกุลจิอุงหกอหนอนบงองหก้าวอิห้ากองหกจิแหงหก่าว้าหลอฟหุสายพหิคนบฟุเผเลุทิกอดิอาสาทยอนดกห้าฬร้าหาวรหอวรหพอาสฝพกอียรพห้อฟพรอหรอีหวรี</p>
+            </div>
+            <div class="section">
+                <h3>ข้อมูลการเรียน</h3>
+                <p>กแอ้าสหก้อหกิลสหกุลจิอุงหกอหนอนบงองหก้าวอิห้ากองหกจิแหงหก่าว้าหลอฟหุสายพหิคนบฟุเผเลุทิกอดิอาสาทยอนดกห้าฬร้าหาวรหอวรหพอาสฝพกอียรพห้อฟพรอหรอีหวรี</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function goHome() {
+        alert("กลับหน้าแรก");
+        // หรือใช้ window.location.href = 'index.html';
+    }
+</script>
+
+</body>
+</html>
