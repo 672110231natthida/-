@@ -1,111 +1,118 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profile</title>
-<style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        background-color: #fff;
-    }
-    /* Header */
-    .header {
-        background-color: #6b0f1a; /* สีพื้นหลังหัวข้อ */
-        color: white;
-        padding: 20px;
-        position: relative;
-    }
-    .header h1 {
-        margin: 0;
-        font-size: 80px;
-        font-weight: bold;
-        background: linear-gradient(to right, #b08a2e, #fff);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
-    .home-btn {
-        position: absolute;
-        right: 20px;
-        top: 30px;
-        background-color: #4da6c0;
-        color: white;
-        border: none;
-        border-radius: 20px;
-        padding: 8px 15px;
-        font-weight: bold;
-        cursor: pointer;
-    }
-    /* Content */
-    .content {
-        display: flex;
-        padding: 40px;
-        gap: 40px;
-    }
-    .profile-pic img {
-        width: 200px;
-        height: 200px;
-        background-color: #ddd;
-        object-fit: cover;
-    }
-    .profile-info {
-        flex: 1;
-    }
-    .profile-info h2 {
-        color: #b08a2e;
-        margin-top: 0;
-    }
-    .info-sections {
-        display: flex;
-        gap: 50px;
-        margin-top: 20px;
-    }
-    .section {
-        width: 300px;
-    }
-    .section h3 {
-        color: #b08a2e;
-        margin-bottom: 10px;
-    }
-    .section p {
-        color: #b08a2e;
-        line-height: 1.5;
-    }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROFILE NATTHIDA</title>
+    <link rel="stylesheet" href="test.css">
 </head>
 <body>
 
-<div class="header">
-    <h1>PROFILE</h1>
-    <button class="home-btn" onclick="goHome()">HOME</button>
-</div>
+    <!-- เมนูนำทาง -->
+    <nav>
+        <div class="logo">PROFILE NATTHIDA</div>
+        <ul>
+            <li><a href="#about">ABOUT ME</a></li>
+            <li><a href="#skills">SKILL</a></li>
+            <li><a href="#performance">PERFORMANCE</a></li>
+            <li><a href="#contact">CONTACT ME</a></li>
+        </ul>
+    </nav>
 
-<div class="content">
-    <div class="profile-pic">
-        <img src="https://via.placeholder.com/200x200.png?text=Profile" alt="Profile Picture">
-    </div>
-    <div class="profile-info">
-        <h2>FNAME LANME</h2>
-        <div class="info-sections">
-            <div class="section">
-                <h3>ประวัติส่วนตัว</h3>
-                <p>กแอ้าสหก้อหกิลสหกุลจิอุงหกอหนอนบงองหก้าวอิห้ากองหกจิแหงหก่าว้าหลอฟหุสายพหิคนบฟุเผเลุทิกอดิอาสาทยอนดกห้าฬร้าหาวรหอวรหพอาสฝพกอียรพห้อฟพรอหรอีหวรี</p>
+    <!-- ส่วน Header -->
+    <header class="hero">
+        <div class="bg-slide"></div>
+        <div class="bg-slide"></div>
+        <div class="bg-slide"></div>
+        <div class="bg-slide"></div>
+
+        <h1>Hello, I am <span>NATTHIDA</span></h1>
+        <p>Web Developer | UI/UX Designer | Student</p>
+        <a href="#contact" class="btn">CONTACT ME</a>
+    </header>
+
+    <!-- เกี่ยวกับฉัน -->
+    <section id="about">
+        <h2>
+           <span class = "BB" >A</span><span class = "BB" >B</span><span class = "BB" >O</span><span class = "BB" >U</span><span class = "BB" >T</span> <span class = "BB" >M</span><span class = "BB" >E</span>
+        </h2>
+        <p>
+            I am a second-year student in the College of Arts, Media and Technology, majoring in Digital Industrial Integration, and currently in the process of being a web developer intern.
+        </p>
+    </section>
+
+    <!-- ทักษะ -->
+    <section id="skills">
+        <h2>
+            <span class = "BB" >S</span><span class = "BB" >K</span><span class = "BB" >I</span><span class = "BB" >L</span><span class = "BB" >L</span>
+        </h2>
+        <div class="skill-list">
+            <div class="skill">HTML / CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Java</div>
+            <div class="skill">UI/UX Design</div>
+        </div>
+    </section>
+
+    <section id="performance">
+    <h2>
+        <span class = "BB" >P</span><span class = "BB" >E</span><span class = "BB" >R</span><span class = "BB" >F</span><span class = "BB" >O</span><span class = "BB" >R</span><span class = "BB" >M</span><span class = "BB" >A</span><span class = "BB" >N</span><span class = "BB" >C</span><span class = "BB" >E</span>
+    </h2>
+    <div class="performance-container">
+        <button class="scroll-btn left">&#10094;</button>
+
+        <div class="performance-grid">
+            <div class="card" onclick="openImage('imag/ProductProject.png')">
+                <img src="imag/ProductProject.png" alt="Project 1">
+                <h3>Website of the Babor Core Teak Project Group</h3>
+                <p>Show product information on the website</p>
             </div>
-            <div class="section">
-                <h3>ข้อมูลการเรียน</h3>
-                <p>กแอ้าสหก้อหกิลสหกุลจิอุงหกอหนอนบงองหก้าวอิห้ากองหกจิแหงหก่าว้าหลอฟหุสายพหิคนบฟุเผเลุทิกอดิอาสาทยอนดกห้าฬร้าหาวรหอวรหพอาสฝพกอียรพห้อฟพรอหรอีหวรี</p>
+            <div class="card" onclick="openImage('imag/เข้าระบบ.png')">
+                <img src="imag/เข้าระบบ.png" alt="Project 2">
+                <h3>Login web page</h3>
+                <p>Collect website visitor information</p>
+            </div>
+            <div class="card" onclick="openImage('imag/open1.png')">
+                <img src="imag/open1.png" alt="Project 3">
+                <h3>Poster design</h3>
+                <p>Poster design</p>
+            </div>
+            <div class="card" onclick="openImage('imag/open2.png')">
+                <img src="imag/open2.png" alt="Project 4">
+                <h3>Poster design</h3>
+                <p>Poster design</p>
+            </div>
+            <div class="card" onclick="openImage('imag/แสงสุดท้าย.png')">
+                <img src="imag/แสงสุดท้าย.png" alt="Project 5">
+                <h3>Design logo website</h3>
+                <p>Design a website logo, Last Light</p>
             </div>
         </div>
+
+        <button class="scroll-btn right">&#10095;</button>
     </div>
-</div>
+</section>
 
-<script>
-    function goHome() {
-        alert("กลับหน้าแรก");
-        // หรือใช้ window.location.href = 'index.html';
-    }
-</script>
+        </div>
+    </section>
 
+    <!-- ติดต่อ -->
+    <section id="contact">
+        <h2>
+            <span class = "BB" >C</span><span class = "BB" >O</span><span class = "BB" >N</span><span class = "BB" >T</span><span class = "BB" >A</span><span class = "BB" >C</span><span class = "BB" >T</span> <span class = "BB" >M</span><span class = "BB" >E</span>
+        </h2>
+        <form>
+            <input type="text" placeholder="Your name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>@672110231 NATTHIDA TANORTHONG</p>
+    </footer>
+
+    <script src="test.js"></script>
 </body>
 </html>
